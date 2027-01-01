@@ -1,3 +1,5 @@
+import CurrentYear from './CurrentYear';
+
 const heroHighlights = [
   'Verified profiles for safer matching',
   'Consent-forward chat with clear boundaries',
@@ -112,7 +114,7 @@ export default function HomePage() {
       </section>
 
       <footer className="footer" style={{ marginTop: 34 }}>
-        <span>© 2026 LuLu & FuSE</span>
+        <span>© <CurrentYear builtIn={new Date().getFullYear()} /> LuLu & FuSE</span>
         <span>18+ only • Consent-first • Safety-first</span>
       </footer>
     </main>
